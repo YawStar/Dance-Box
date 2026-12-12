@@ -1,6 +1,7 @@
 # 📦 YawStar Dance-Box
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-1.0.0.12-00A9E0?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Free-brightgreen?style=for-the-badge)
 
