@@ -6,7 +6,9 @@
 
 **YawStar Dance-Box** သည် မြန်မာနိုင်ငံမှ အင်တာနက်အသုံးပြုသူများအတွက် အထူးရည်ရွယ်၍ ဖန်တီးထားသော၊ အသုံးပြုရလွယ်ကူပြီး အစွမ်းထက်သည့် **Free VPN Client** တစ်ခုဖြစ်ပါသည်။
 
-Windows OS (x64) ပေါ်တွင် အခြေခံထားပြီး ခေတ်မီ Network Protocols များဖြစ်သော VMess, VLess, Trojan, ShadowSock တို့​ကို အသုံးပြုကာ အင်တာနက်လွတ်လပ်ခွင့်နှင့် လုံခြုံရေးကို အကောင်းဆုံး ထောက်ပံ့ပေးထားပါသည်။
+**Windows OS (x64)** ပေါ်တွင် အခြေခံထားပြီး ခေတ်မီ Network Protocols များဖြစ်သော VMess, VLess, Trojan, ShadowSock တို့​ကို အသုံးပြုကာ အင်တာနက်လွတ်လပ်ခွင့်နှင့် လုံခြုံရေးကို အကောင်းဆုံး ထောက်ပံ့ပေးထားပါသည်။
+
+**Android OS (arm64)** အတွက်အသုံးပြူလိုသူများ ကတော့ [Yawstar Dance-Box Android](https://github.com/YawStar/Dance-Box-Android/) မှာသွားရောက် ဒေါင်းယူနိုင်ပါတယ်။
 
 ---
 
@@ -41,8 +43,8 @@ Windows OS (x64) ပေါ်တွင် အခြေခံထားပြီ�
 
 * **Language:** Kotlin, Java, Go
 * **Core:** sing-box
-* **Architecture:** Windows x64, ARM64(Comming Soon)
-* **Platform:** Windows, Android(Comming Soon)
+* **Architecture:** Windows x64, arm64-v8a, armeabi-v7a, x86_64
+* **Platform:** [Windows](https://github.com/YawStar/Dance-Box), [Android](https://github.com/YawStar/Dance-Box-Android)
 
 ---
 
